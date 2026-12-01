@@ -128,7 +128,7 @@
     "desc": "A calibrated context sieve for Claude Code: every tool result is judged by a System One model before it enters context."
   },
   "tamaratran/fast-jev-compaction": {
-    "stars": 8033,
+    "stars": 8036,
     "created": "2026-09-17",
     "pushed": "2026-09-18",
     "lang": "TypeScript",
@@ -136,7 +136,7 @@
     "desc": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or "
   },
   "tamaratran/jev-pruner": {
-    "stars": 170,
+    "stars": 171,
     "created": "2026-09-18",
     "pushed": "2026-09-30",
     "lang": "TypeScript",
@@ -266,7 +266,7 @@
   "Ying-Kai-Liao/jev-browser": {
     "stars": 139,
     "created": "2026-09-16",
-    "pushed": "2026-10-31",
+    "pushed": "2026-11-30",
     "lang": "JavaScript",
     "archived": false,
     "desc": "Browser automation where an LLM plans and Jev (Typesafe System One) decides. Library, CLI and MCP server."
@@ -290,13 +290,13 @@
   "jkudish/jev-browser": {
     "stars": 378,
     "created": "2026-09-17",
-    "pushed": "2026-11-28",
+    "pushed": "2026-12-01",
     "lang": "JavaScript",
     "archived": false,
     "desc": "Browser use using Typesafe's Jev model"
   },
   "browser-use/jev-ultrafast": {
-    "stars": 24801,
+    "stars": 24822,
     "created": "2026-09-16",
     "pushed": "2026-11-30",
     "lang": "Python",
@@ -304,7 +304,7 @@
     "desc": "Fastest and cheapest web agent"
   },
   "jev-chat/jev-chat-jarvis": {
-    "stars": 8552,
+    "stars": 8560,
     "created": "2026-09-21",
     "pushed": "2026-11-05",
     "lang": "Kotlin",
@@ -312,7 +312,7 @@
     "desc": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android "
   },
   "jarrodwatts/jev-trader": {
-    "stars": 3162,
+    "stars": 3166,
     "created": "2026-09-16",
     "pushed": "2026-10-13",
     "lang": "TypeScript",
@@ -344,7 +344,7 @@
     "desc": "Ask your house a question, get a number back. Home Assistant integration for TypeSafe Jev: typed answers as sensors, four actions for automations, and a convers"
   },
   "thruwire/foreman": {
-    "stars": 841,
+    "stars": 846,
     "created": "2026-09-17",
     "pushed": "2026-10-15",
     "lang": "Python",
@@ -352,7 +352,7 @@
     "desc": "An agent supervisor and software factory foreman powered by decision models"
   },
   "Silbercue/public-browser": {
-    "stars": 22,
+    "stars": 23,
     "created": "2026-04-07",
     "pushed": "2026-11-18",
     "lang": "TypeScript",
@@ -426,7 +426,7 @@
   "jkudish/jev-mcp": {
     "stars": 598,
     "created": "2026-09-17",
-    "pushed": "2026-11-28",
+    "pushed": "2026-12-01",
     "lang": "JavaScript",
     "archived": false,
     "desc": "Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools."
@@ -440,7 +440,7 @@
     "desc": "System One MCP connector to evaluate anything fast and cheap. Give your AI agent direct access to models like: Jev, D1, CLM and Laya"
   },
   "vinilana/jev-gateway": {
-    "stars": 325,
+    "stars": 326,
     "created": "2026-09-18",
     "pushed": "2026-11-23",
     "lang": "TypeScript",
@@ -472,7 +472,7 @@
     "desc": "A family of System One-style models fine-tuned from Qwen3.5, designed for one-pass typed decisions with calibrated probabilities."
   },
   "logan-markewich/jeff": {
-    "stars": 321,
+    "stars": 322,
     "created": "2026-09-19",
     "pushed": "2026-09-20",
     "lang": "Python",
@@ -496,7 +496,7 @@
     "desc": "Turn any open model into a classifier/jev endpoint"
   },
   "jaredpalmer/kev": {
-    "stars": 10175,
+    "stars": 10186,
     "created": "2026-09-17",
     "pushed": "2026-11-25",
     "lang": "Python",
@@ -520,9 +520,9 @@
     "desc": "The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev."
   },
   "razorback16/openjev": {
-    "stars": 807,
+    "stars": 809,
     "created": "2026-09-18",
-    "pushed": "2026-10-13",
+    "pushed": "2026-12-01",
     "lang": "Python",
     "archived": false,
     "desc": "Open, Jev-compatible System One decision server on DiffusionGemma"
@@ -536,7 +536,7 @@
     "desc": "Jev-compatible API endpoint based on open models (prefill-only)"
   },
   "nokia-applied-research/AnyJev": {
-    "stars": 1692,
+    "stars": 1695,
     "created": "2026-09-21",
     "pushed": "2026-10-21",
     "lang": "Python",
@@ -544,7 +544,7 @@
     "desc": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating, welcome any issue and PR request)"
   },
   "fstandhartinger/jevbench": {
-    "stars": 357,
+    "stars": 358,
     "created": "2026-09-19",
     "pushed": "2026-10-15",
     "lang": "Python",
@@ -632,7 +632,7 @@
     "desc": "Open-source AI email triage for Gmail. Sorts your inbox into Needs reply, Updates, Promos, Sales and Spam with Jev, TypeSafe AI's decision model, via Vercel AI "
   },
   "rmalde/minecraft-agent": {
-    "stars": 614,
+    "stars": 615,
     "created": "2026-09-20",
     "pushed": "2026-09-20",
     "lang": "JavaScript",
@@ -640,7 +640,7 @@
     "desc": "Astra planner and JEV controller for Minecraft, with native recording, tested routes, and run verification."
   },
   "fhshaik/typesafe-mario": {
-    "stars": 465,
+    "stars": 466,
     "created": "2026-09-16",
     "pushed": "2026-09-16",
     "lang": "Python",
@@ -648,7 +648,7 @@
     "desc": "A TypeSafe/Jev agent that plays Super Mario Bros. from structured emulator state."
   },
   "RomanSlack/jev-drone": {
-    "stars": 305,
+    "stars": 307,
     "created": "2026-09-16",
     "pushed": "2026-09-24",
     "lang": "Python",
