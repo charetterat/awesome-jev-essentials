@@ -1,6 +1,6 @@
 {
   "gargpratyush/jev-router": {
-    "stars": 676,
+    "stars": 677,
     "created": "2026-09-16",
     "pushed": "2026-09-19",
     "lang": "JavaScript",
@@ -88,7 +88,7 @@
     "desc": "TypeSafe Jev as a decision layer for the Pi coding agent: a measured tool-call gate plus jev_ask for typed, calibrated answers"
   },
   "qkal/Canny": {
-    "stars": 136,
+    "stars": 137,
     "created": "2026-09-11",
     "pushed": "2026-11-13",
     "lang": "TypeScript",
@@ -98,7 +98,7 @@
   "jesset/pi-verdict": {
     "stars": 14,
     "created": "2026-08-25",
-    "pushed": "2026-10-30",
+    "pushed": "2026-12-02",
     "lang": "TypeScript",
     "archived": false,
     "desc": "A minimal  permission gate for Pi in the style of Claude Code's auto mode"
@@ -128,7 +128,7 @@
     "desc": "A calibrated context sieve for Claude Code: every tool result is judged by a System One model before it enters context."
   },
   "tamaratran/fast-jev-compaction": {
-    "stars": 8036,
+    "stars": 8042,
     "created": "2026-09-17",
     "pushed": "2026-09-18",
     "lang": "TypeScript",
@@ -192,7 +192,7 @@
     "desc": "TypeSafe Jev as the pi coding agent's quiet decision layer"
   },
   "kerpopule/hermes-jev-skills": {
-    "stars": 1373,
+    "stars": 1376,
     "created": "2026-09-18",
     "pushed": "2026-11-29",
     "lang": "Python",
@@ -272,7 +272,7 @@
     "desc": "Browser automation where an LLM plans and Jev (Typesafe System One) decides. Library, CLI and MCP server."
   },
   "wy-coliney/jev-browser-use": {
-    "stars": 1217,
+    "stars": 1216,
     "created": "2026-09-18",
     "pushed": "2026-10-19",
     "lang": "JavaScript",
@@ -290,13 +290,13 @@
   "jkudish/jev-browser": {
     "stars": 378,
     "created": "2026-09-17",
-    "pushed": "2026-12-01",
+    "pushed": "2026-12-02",
     "lang": "JavaScript",
     "archived": false,
     "desc": "Browser use using Typesafe's Jev model"
   },
   "browser-use/jev-ultrafast": {
-    "stars": 24822,
+    "stars": 24835,
     "created": "2026-09-16",
     "pushed": "2026-11-30",
     "lang": "Python",
@@ -304,7 +304,7 @@
     "desc": "Fastest and cheapest web agent"
   },
   "jev-chat/jev-chat-jarvis": {
-    "stars": 8560,
+    "stars": 8576,
     "created": "2026-09-21",
     "pushed": "2026-11-05",
     "lang": "Kotlin",
@@ -344,7 +344,7 @@
     "desc": "Ask your house a question, get a number back. Home Assistant integration for TypeSafe Jev: typed answers as sensors, four actions for automations, and a convers"
   },
   "thruwire/foreman": {
-    "stars": 846,
+    "stars": 848,
     "created": "2026-09-17",
     "pushed": "2026-10-15",
     "lang": "Python",
@@ -424,7 +424,7 @@
     "desc": "Community TypeSafe AI playground: 110 use cases, games, dilemmas and model challenges, with editable prompts, A/B comparisons and a mobile-friendly UI."
   },
   "jkudish/jev-mcp": {
-    "stars": 598,
+    "stars": 599,
     "created": "2026-09-17",
     "pushed": "2026-12-01",
     "lang": "JavaScript",
@@ -496,15 +496,15 @@
     "desc": "Turn any open model into a classifier/jev endpoint"
   },
   "jaredpalmer/kev": {
-    "stars": 10186,
+    "stars": 10206,
     "created": "2026-09-17",
-    "pushed": "2026-11-25",
+    "pushed": "2026-12-02",
     "lang": "Python",
     "archived": false,
     "desc": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own"
   },
   "TianyuCodings/NanoJev": {
-    "stars": 2606,
+    "stars": 2607,
     "created": "2026-09-17",
     "pushed": "2026-10-16",
     "lang": "Python",
@@ -522,7 +522,7 @@
   "razorback16/openjev": {
     "stars": 809,
     "created": "2026-09-18",
-    "pushed": "2026-12-01",
+    "pushed": "2026-12-02",
     "lang": "Python",
     "archived": false,
     "desc": "Open, Jev-compatible System One decision server on DiffusionGemma"
@@ -536,7 +536,7 @@
     "desc": "Jev-compatible API endpoint based on open models (prefill-only)"
   },
   "nokia-applied-research/AnyJev": {
-    "stars": 1695,
+    "stars": 1698,
     "created": "2026-09-21",
     "pushed": "2026-10-21",
     "lang": "Python",
@@ -544,7 +544,7 @@
     "desc": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating, welcome any issue and PR request)"
   },
   "fstandhartinger/jevbench": {
-    "stars": 358,
+    "stars": 360,
     "created": "2026-09-19",
     "pushed": "2026-10-15",
     "lang": "Python",
@@ -616,7 +616,7 @@
     "desc": "A very fast document classifier/splitter using Jev "
   },
   "realZachi/pg-jev": {
-    "stars": 1323,
+    "stars": 1324,
     "created": "2026-09-17",
     "pushed": "2026-10-06",
     "lang": "Shell",
