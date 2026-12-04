@@ -192,7 +192,7 @@
     "desc": "TypeSafe Jev as the pi coding agent's quiet decision layer"
   },
   "kerpopule/hermes-jev-skills": {
-    "stars": 1376,
+    "stars": 1377,
     "created": "2026-09-18",
     "pushed": "2026-11-29",
     "lang": "Python",
@@ -296,7 +296,7 @@
     "desc": "Browser use using Typesafe's Jev model"
   },
   "browser-use/jev-ultrafast": {
-    "stars": 24835,
+    "stars": 24848,
     "created": "2026-09-16",
     "pushed": "2026-11-30",
     "lang": "Python",
@@ -304,7 +304,7 @@
     "desc": "Fastest and cheapest web agent"
   },
   "jev-chat/jev-chat-jarvis": {
-    "stars": 8576,
+    "stars": 8583,
     "created": "2026-09-21",
     "pushed": "2026-11-05",
     "lang": "Kotlin",
@@ -320,7 +320,7 @@
     "desc": "One AI trade decision every Monad block. Jev on Kuru MON-USDC."
   },
   "Sac-Y/Jev-cu": {
-    "stars": 633,
+    "stars": 634,
     "created": "2026-09-18",
     "pushed": "2026-09-22",
     "lang": "JavaScript",
@@ -344,7 +344,7 @@
     "desc": "Ask your house a question, get a number back. Home Assistant integration for TypeSafe Jev: typed answers as sensors, four actions for automations, and a convers"
   },
   "thruwire/foreman": {
-    "stars": 848,
+    "stars": 849,
     "created": "2026-09-17",
     "pushed": "2026-10-15",
     "lang": "Python",
@@ -362,7 +362,7 @@
   "shiftynick/jev-axi": {
     "stars": 49,
     "created": "2026-09-16",
-    "pushed": "2026-11-27",
+    "pushed": "2026-12-03",
     "lang": "TypeScript",
     "archived": false,
     "desc": "Agent-ergonomic CLI for TypeSafe's Jev: fast calibrated judgments (pick, rate, check, rank, triage, guard) from the shell"
@@ -424,7 +424,7 @@
     "desc": "Community TypeSafe AI playground: 110 use cases, games, dilemmas and model challenges, with editable prompts, A/B comparisons and a mobile-friendly UI."
   },
   "jkudish/jev-mcp": {
-    "stars": 599,
+    "stars": 600,
     "created": "2026-09-17",
     "pushed": "2026-12-01",
     "lang": "JavaScript",
@@ -434,13 +434,13 @@
   "itsmostafa/typesafe-mcp": {
     "stars": 366,
     "created": "2026-09-17",
-    "pushed": "2026-11-09",
+    "pushed": "2026-12-03",
     "lang": "Go",
     "archived": false,
     "desc": "System One MCP connector to evaluate anything fast and cheap. Give your AI agent direct access to models like: Jev, D1, CLM and Laya"
   },
   "vinilana/jev-gateway": {
-    "stars": 326,
+    "stars": 327,
     "created": "2026-09-18",
     "pushed": "2026-11-23",
     "lang": "TypeScript",
@@ -448,7 +448,7 @@
     "desc": "An easy way to use jev with your coding agent for tool calling reasoning"
   },
   "peterfriese/jev-foundation-models": {
-    "stars": 130,
+    "stars": 131,
     "created": "2026-09-21",
     "pushed": "2026-11-29",
     "lang": "Swift",
@@ -464,7 +464,7 @@
     "desc": "Official curated plugins for Cline CLI and extensions"
   },
   "Mapika/decider": {
-    "stars": 1035,
+    "stars": 1038,
     "created": "2026-09-16",
     "pushed": "2026-10-20",
     "lang": "Python",
@@ -480,7 +480,7 @@
     "desc": "A self-hosted drop-in replacement for TypeSafe's jev, powered by GliFormer."
   },
   "kshetrajna12/reflex": {
-    "stars": 176,
+    "stars": 177,
     "created": "2026-09-17",
     "pushed": "2026-10-06",
     "lang": "Python",
@@ -496,9 +496,9 @@
     "desc": "Turn any open model into a classifier/jev endpoint"
   },
   "jaredpalmer/kev": {
-    "stars": 10206,
+    "stars": 10224,
     "created": "2026-09-17",
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-03",
     "lang": "Python",
     "archived": false,
     "desc": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own"
@@ -522,7 +522,7 @@
   "razorback16/openjev": {
     "stars": 809,
     "created": "2026-09-18",
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-03",
     "lang": "Python",
     "archived": false,
     "desc": "Open, Jev-compatible System One decision server on DiffusionGemma"
@@ -536,7 +536,7 @@
     "desc": "Jev-compatible API endpoint based on open models (prefill-only)"
   },
   "nokia-applied-research/AnyJev": {
-    "stars": 1698,
+    "stars": 1702,
     "created": "2026-09-21",
     "pushed": "2026-10-21",
     "lang": "Python",
@@ -592,7 +592,7 @@
     "desc": "A Jev-like decision engine powered by DiffusionGemma and SGLang. Jev with eyes. "
   },
   "shitianfang/jev-use": {
-    "stars": 86,
+    "stars": 87,
     "created": "2026-09-19",
     "pushed": "2026-09-22",
     "lang": "JavaScript",
@@ -616,7 +616,7 @@
     "desc": "A very fast document classifier/splitter using Jev "
   },
   "realZachi/pg-jev": {
-    "stars": 1324,
+    "stars": 1325,
     "created": "2026-09-17",
     "pushed": "2026-10-06",
     "lang": "Shell",
@@ -632,7 +632,7 @@
     "desc": "Open-source AI email triage for Gmail. Sorts your inbox into Needs reply, Updates, Promos, Sales and Spam with Jev, TypeSafe AI's decision model, via Vercel AI "
   },
   "rmalde/minecraft-agent": {
-    "stars": 615,
+    "stars": 616,
     "created": "2026-09-20",
     "pushed": "2026-09-20",
     "lang": "JavaScript",
