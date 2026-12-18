@@ -98,7 +98,7 @@
   "jesset/pi-verdict": {
     "stars": 16,
     "created": "2026-08-25",
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-18",
     "lang": "TypeScript",
     "archived": false,
     "desc": "A minimal  permission gate for Pi in the style of Claude Code's auto mode"
@@ -128,7 +128,7 @@
     "desc": "A calibrated context sieve for Claude Code: every tool result is judged by a System One model before it enters context."
   },
   "tamaratran/fast-jev-compaction": {
-    "stars": 8074,
+    "stars": 8076,
     "created": "2026-09-17",
     "pushed": "2026-09-18",
     "lang": "TypeScript",
@@ -192,7 +192,7 @@
     "desc": "TypeSafe Jev as the pi coding agent's quiet decision layer"
   },
   "kerpopule/hermes-jev-skills": {
-    "stars": 1395,
+    "stars": 1397,
     "created": "2026-09-18",
     "pushed": "2026-11-29",
     "lang": "Python",
@@ -248,7 +248,7 @@
     "desc": "Jev-powered semantic code search for coding agents — find behavior across repositories via CLI or MCP, with exact source excerpts and line numbers."
   },
   "devagrawal09/jev-review": {
-    "stars": 712,
+    "stars": 710,
     "created": "2026-09-16",
     "pushed": "2026-09-17",
     "lang": "TypeScript",
@@ -288,7 +288,7 @@
     "desc": "Control a real browser by voice. Jev (TypeSafe System One) decides intent + target in ~300 ms per spoken word; Playwright acts — often before you finish the sen"
   },
   "jkudish/jev-browser": {
-    "stars": 383,
+    "stars": 385,
     "created": "2026-09-17",
     "pushed": "2026-12-16",
     "lang": "JavaScript",
@@ -296,7 +296,7 @@
     "desc": "Browser use using Typesafe's Jev model"
   },
   "browser-use/jev-ultrafast": {
-    "stars": 25090,
+    "stars": 25102,
     "created": "2026-09-16",
     "pushed": "2026-11-30",
     "lang": "Python",
@@ -304,7 +304,7 @@
     "desc": "Fastest and cheapest web agent"
   },
   "jev-chat/jev-chat-jarvis": {
-    "stars": 8676,
+    "stars": 8682,
     "created": "2026-09-21",
     "pushed": "2026-11-05",
     "lang": "Kotlin",
@@ -312,7 +312,7 @@
     "desc": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android "
   },
   "jarrodwatts/jev-trader": {
-    "stars": 3176,
+    "stars": 3177,
     "created": "2026-09-16",
     "pushed": "2026-10-13",
     "lang": "TypeScript",
@@ -344,7 +344,7 @@
     "desc": "Ask your house a question, get a number back. Home Assistant integration for TypeSafe Jev: typed answers as sensors, four actions for automations, and a convers"
   },
   "thruwire/foreman": {
-    "stars": 864,
+    "stars": 867,
     "created": "2026-09-17",
     "pushed": "2026-10-15",
     "lang": "Python",
@@ -416,7 +416,7 @@
     "desc": ""
   },
   "TypeSafeAI/typesafe-playground": {
-    "stars": 29,
+    "stars": 30,
     "created": "2026-09-16",
     "pushed": "2026-12-08",
     "lang": "TypeScript",
@@ -424,7 +424,7 @@
     "desc": "Community TypeSafe AI playground: 110 use cases, games, dilemmas and model challenges, with editable prompts, A/B comparisons and a mobile-friendly UI."
   },
   "jkudish/jev-mcp": {
-    "stars": 604,
+    "stars": 608,
     "created": "2026-09-17",
     "pushed": "2026-12-16",
     "lang": "JavaScript",
@@ -432,7 +432,7 @@
     "desc": "Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools."
   },
   "itsmostafa/typesafe-mcp": {
-    "stars": 367,
+    "stars": 368,
     "created": "2026-09-17",
     "pushed": "2026-12-03",
     "lang": "Go",
@@ -448,7 +448,7 @@
     "desc": "An easy way to use jev with your coding agent for tool calling reasoning"
   },
   "peterfriese/jev-foundation-models": {
-    "stars": 135,
+    "stars": 136,
     "created": "2026-09-21",
     "pushed": "2026-11-29",
     "lang": "Swift",
@@ -464,7 +464,7 @@
     "desc": "Official curated plugins for Cline CLI and extensions"
   },
   "Mapika/decider": {
-    "stars": 1045,
+    "stars": 1046,
     "created": "2026-09-16",
     "pushed": "2026-10-20",
     "lang": "Python",
@@ -496,9 +496,9 @@
     "desc": "Turn any open model into a classifier/jev endpoint"
   },
   "jaredpalmer/kev": {
-    "stars": 10848,
+    "stars": 10874,
     "created": "2026-09-17",
-    "pushed": "2026-12-13",
+    "pushed": "2026-12-17",
     "lang": "Python",
     "archived": false,
     "desc": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own"
@@ -520,7 +520,7 @@
     "desc": "The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev."
   },
   "razorback16/openjev": {
-    "stars": 813,
+    "stars": 816,
     "created": "2026-09-18",
     "pushed": "2026-12-05",
     "lang": "Python",
@@ -536,7 +536,7 @@
     "desc": "Jev-compatible API endpoint based on open models (prefill-only)"
   },
   "nokia-applied-research/AnyJev": {
-    "stars": 1741,
+    "stars": 1742,
     "created": "2026-09-21",
     "pushed": "2026-10-21",
     "lang": "Python",
@@ -616,7 +616,7 @@
     "desc": "A very fast document classifier/splitter using Jev "
   },
   "realZachi/pg-jev": {
-    "stars": 1343,
+    "stars": 1384,
     "created": "2026-09-17",
     "pushed": "2026-10-06",
     "lang": "Shell",
