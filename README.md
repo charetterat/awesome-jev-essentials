@@ -289,6 +289,7 @@ that a search returns.**
 - [AI Search Visibility & GEO Stack Cost Guide](https://github.com/charetterat/ai-search-visibility-seo-stack)
 - [Systeme.io vs Self-Hosted Funnel & Email Stack Monthly Cost](https://github.com/charetterat/systeme-io-vs-self-hosted-funnel-cost)
 - [Bunny CDN vs Cloudflare R2 & AWS S3 Egress Cost Calculator](https://github.com/charetterat/bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost)
+- [UptimeRobot vs Uptime Kuma: Self-Hosted Cost for 20, 100 & 500 Monitors (2026)](https://github.com/charetterat/uptimerobot-vs-uptime-kuma-self-hosted-cost) — Monthly monitoring TCO comparing hosted tiers with one self-hosted VPS.
 - [Awesome Agent Motion Skills](https://github.com/charetterat/awesome-agent-motion-skills)
 - [Awesome Muse Gadgets](https://github.com/charetterat/awesome-muse-gadgets)
 - [Clean-Room Reimplementations](https://github.com/charetterat/clean-room-reimplementations)
