@@ -13,7 +13,7 @@
 **English** · [中文](README.zh-CN.md)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Last%20updated-2026-11-05-green" alt="Last updated">
+  <img src="https://img.shields.io/badge/Last%20updated-2026-12-21-green" alt="Last updated">
 </p>
 
 ## What this is
@@ -280,3 +280,15 @@ that a search returns.**
 - ✍️ **New entries have to earn their place.** See
   [CONTRIBUTING.md](CONTRIBUTING.md). The short version: **if we cannot say why
   a project is on this list, it does not go on.**
+
+---
+
+### Related guides by this maintainer
+
+- [AI Agent & Multi-Model Automation Pricing Guide (2026)](https://github.com/charetterat/ai-agent-automation-pricing-guide)
+- [AI Search Visibility & GEO Stack Cost Guide](https://github.com/charetterat/ai-search-visibility-seo-stack)
+- [Systeme.io vs Self-Hosted Funnel & Email Stack Monthly Cost](https://github.com/charetterat/systeme-io-vs-self-hosted-funnel-cost)
+- [Bunny CDN vs Cloudflare R2 & AWS S3 Egress Cost Calculator](https://github.com/charetterat/bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost)
+- [Awesome Agent Motion Skills](https://github.com/charetterat/awesome-agent-motion-skills)
+- [Awesome Muse Gadgets](https://github.com/charetterat/awesome-muse-gadgets)
+- [Clean-Room Reimplementations](https://github.com/charetterat/clean-room-reimplementations)
