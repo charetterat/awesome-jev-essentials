@@ -8,7 +8,7 @@
     "desc": "Route to the cheapest model in claude code for your task using jev-router"
   },
   "prismhq/jev-router": {
-    "stars": 16,
+    "stars": 17,
     "created": "2026-09-17",
     "pushed": "2026-09-17",
     "lang": "Python",
@@ -24,7 +24,7 @@
     "desc": "Jev Auto Router: turn-pinned model and effort routing for Codex via TypeSafe Jev."
   },
   "shimo4228/jev-skill-router": {
-    "stars": 23,
+    "stars": 24,
     "created": "2026-09-21",
     "pushed": "2026-10-10",
     "lang": "Python",
@@ -80,7 +80,7 @@
     "desc": "Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks"
   },
   "y0usaf/pi-jev": {
-    "stars": 171,
+    "stars": 170,
     "created": "2026-09-16",
     "pushed": "2026-10-31",
     "lang": "TypeScript",
@@ -104,7 +104,7 @@
     "desc": "A minimal  permission gate for Pi in the style of Claude Code's auto mode"
   },
   "raihankhan-rk/diffjury": {
-    "stars": 9,
+    "stars": 10,
     "created": "2026-09-17",
     "pushed": "2026-09-22",
     "lang": "TypeScript",
@@ -128,7 +128,7 @@
     "desc": "A calibrated context sieve for Claude Code: every tool result is judged by a System One model before it enters context."
   },
   "tamaratran/fast-jev-compaction": {
-    "stars": 8080,
+    "stars": 8079,
     "created": "2026-09-17",
     "pushed": "2026-09-18",
     "lang": "TypeScript",
@@ -152,7 +152,7 @@
     "desc": "Pi extension: verbatim context compaction with TypeSafe Jev decisions"
   },
   "leonaaardob/fast-dev-compaction": {
-    "stars": 13,
+    "stars": 14,
     "created": "2026-09-18",
     "pushed": "2026-09-19",
     "lang": "TypeScript",
@@ -192,9 +192,9 @@
     "desc": "TypeSafe Jev as the pi coding agent's quiet decision layer"
   },
   "kerpopule/hermes-jev-skills": {
-    "stars": 1401,
+    "stars": 1409,
     "created": "2026-09-18",
-    "pushed": "2026-11-29",
+    "pushed": "2026-12-21",
     "lang": "Python",
     "archived": false,
     "desc": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)"
@@ -208,7 +208,7 @@
     "desc": "A skill for writing and improving programs that call Jev, TypeSafe's System One model"
   },
   "kitze/skillbox": {
-    "stars": 289,
+    "stars": 290,
     "created": "2026-09-17",
     "pushed": "2026-12-13",
     "lang": "TypeScript",
@@ -296,7 +296,7 @@
     "desc": "Browser use using Typesafe's Jev model"
   },
   "browser-use/jev-ultrafast": {
-    "stars": 25111,
+    "stars": 25118,
     "created": "2026-09-16",
     "pushed": "2026-11-30",
     "lang": "Python",
@@ -304,7 +304,7 @@
     "desc": "Fastest and cheapest web agent"
   },
   "jev-chat/jev-chat-jarvis": {
-    "stars": 8711,
+    "stars": 8723,
     "created": "2026-09-21",
     "pushed": "2026-11-05",
     "lang": "Kotlin",
@@ -312,7 +312,7 @@
     "desc": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android "
   },
   "jarrodwatts/jev-trader": {
-    "stars": 3176,
+    "stars": 3180,
     "created": "2026-09-16",
     "pushed": "2026-10-13",
     "lang": "TypeScript",
@@ -320,7 +320,7 @@
     "desc": "One AI trade decision every Monad block. Jev on Kuru MON-USDC."
   },
   "Sac-Y/Jev-cu": {
-    "stars": 636,
+    "stars": 638,
     "created": "2026-09-18",
     "pushed": "2026-09-22",
     "lang": "JavaScript",
@@ -384,7 +384,7 @@
     "desc": "ACP and MCP adapter that bridges TypeSafe Jev with any LLM — computer use and typed decisions alongside Codex, Claude, Grok, and OpenCode."
   },
   "valentynkit/jev-belay": {
-    "stars": 46,
+    "stars": 45,
     "created": "2026-09-18",
     "pushed": "2026-10-09",
     "lang": "JavaScript",
@@ -392,7 +392,7 @@
     "desc": "Claude Code Stop hook that blocks an unverified done: reads the transcript for evidence, asks Jev once, fails open on everything else"
   },
   "gtaras7/typesafe-jev": {
-    "stars": 10,
+    "stars": 11,
     "created": "2026-09-17",
     "pushed": "2026-10-02",
     "lang": "TypeScript",
@@ -440,7 +440,7 @@
     "desc": "System One MCP connector to evaluate anything fast and cheap. Give your AI agent direct access to models like: Jev, D1, CLM and Laya"
   },
   "vinilana/jev-gateway": {
-    "stars": 327,
+    "stars": 326,
     "created": "2026-09-18",
     "pushed": "2026-11-23",
     "lang": "TypeScript",
@@ -496,15 +496,15 @@
     "desc": "Turn any open model into a classifier/jev endpoint"
   },
   "jaredpalmer/kev": {
-    "stars": 10931,
+    "stars": 10941,
     "created": "2026-09-17",
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-21",
     "lang": "Python",
     "archived": false,
     "desc": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own"
   },
   "TianyuCodings/NanoJev": {
-    "stars": 2624,
+    "stars": 2626,
     "created": "2026-09-17",
     "pushed": "2026-12-18",
     "lang": "Python",
@@ -520,7 +520,7 @@
     "desc": "The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev."
   },
   "razorback16/openjev": {
-    "stars": 817,
+    "stars": 820,
     "created": "2026-09-18",
     "pushed": "2026-12-05",
     "lang": "Python",
@@ -536,7 +536,7 @@
     "desc": "Jev-compatible API endpoint based on open models (prefill-only)"
   },
   "nokia-applied-research/AnyJev": {
-    "stars": 1746,
+    "stars": 1745,
     "created": "2026-09-21",
     "pushed": "2026-10-21",
     "lang": "Python",
@@ -592,7 +592,7 @@
     "desc": "A Jev-like decision engine powered by DiffusionGemma and SGLang. Jev with eyes. "
   },
   "shitianfang/jev-use": {
-    "stars": 90,
+    "stars": 91,
     "created": "2026-09-19",
     "pushed": "2026-09-22",
     "lang": "JavaScript",
@@ -600,7 +600,7 @@
     "desc": "Claude Code / Codex / pi plugin that hands agent steps needing no text output to Jev (TypeSafe's judgment model) — measured p50 ~230 ms and ~$0.02 per 1,000 jud"
   },
   "kyotofin/tax-doc-classifier": {
-    "stars": 521,
+    "stars": 522,
     "created": "2026-09-18",
     "pushed": "2026-09-29",
     "lang": "TypeScript",
@@ -632,7 +632,7 @@
     "desc": "Open-source AI email triage for Gmail. Sorts your inbox into Needs reply, Updates, Promos, Sales and Spam with Jev, TypeSafe AI's decision model, via Vercel AI "
   },
   "rmalde/minecraft-agent": {
-    "stars": 616,
+    "stars": 615,
     "created": "2026-09-20",
     "pushed": "2026-09-20",
     "lang": "JavaScript",
@@ -640,7 +640,7 @@
     "desc": "Astra planner and JEV controller for Minecraft, with native recording, tested routes, and run verification."
   },
   "fhshaik/typesafe-mario": {
-    "stars": 467,
+    "stars": 468,
     "created": "2026-09-16",
     "pushed": "2026-09-16",
     "lang": "Python",

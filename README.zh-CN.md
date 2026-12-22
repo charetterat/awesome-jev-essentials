@@ -13,7 +13,7 @@
 **English** · [中文](README.zh-CN.md)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Last%20updated-2026-12-21-green" alt="Last updated">
+  <img src="https://img.shields.io/badge/Last%20updated-2026-11-05-green" alt="Last updated">
 </p>
 
 ## 这是什么
@@ -266,15 +266,3 @@
   ⚠️ 没有这一条的话，死链只会安静地挂在那儿，看起来一切正常。
 - ✍️ **新条目要说得出理由才进得来。** 见 [CONTRIBUTING.md](CONTRIBUTING.md)，
   一句话概括：**说不出「为什么它在清单上」，它就不在。**
-
----
-
-### 同账号相关主题仓
-
-- [AI 代理自动化与多模型订阅成本对比 (2026)](https://github.com/charetterat/ai-agent-automation-pricing-guide)
-- [AI 搜索可见性与 GEO 工具栈成本指南](https://github.com/charetterat/ai-search-visibility-seo-stack)
-- [Systeme.io vs 自托管漏斗与邮件栈月度成本对比](https://github.com/charetterat/systeme-io-vs-self-hosted-funnel-cost)
-- [Bunny CDN vs Cloudflare R2 与 AWS S3 流量分发成本测算](https://github.com/charetterat/bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost)
-- [Agent Motion Skills 精选索引](https://github.com/charetterat/awesome-agent-motion-skills)
-- [Muse Gadgets 工具与硬件清单](https://github.com/charetterat/awesome-muse-gadgets)
-- [Clean-Room 开源重构项目清单](https://github.com/charetterat/clean-room-reimplementations)
